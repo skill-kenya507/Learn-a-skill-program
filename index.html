@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="LEARN A SKILL PROGRAM — practical skills, opportunity and growth for learners across Kenya.">
+<title>LEARN A SKILL PROGRAM | Skills for a Better Future</title>
+<style>
+:root{--ink:#101820;--navy:#071b2b;--gold:#f2b544;--cream:#f7f5ef;--muted:#aab6bf;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+header{background:rgba(7,27,43,.97);color:white;position:sticky;top:0;z-index:5;border-bottom:1px solid #294052}
+.nav{max-width:1160px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:900;letter-spacing:1px;line-height:1.1}.brand span{display:block;color:var(--gold);font-size:11px;letter-spacing:2.5px;margin-top:5px}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--gold)}.lang{background:var(--gold);border:0;border-radius:3px;padding:9px 12px;font-weight:bold;cursor:pointer}
+.hero{background:linear-gradient(110deg,rgba(4,20,33,.96),rgba(4,20,33,.76)),url('https://images.unsplash.com/photo-1524170377894-7e5b7f3b1f7d?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;min-height:590px;display:flex;align-items:center}
+.hero-inner{max-width:1160px;margin:auto;padding:80px 22px;width:100%}.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:3px;font-size:13px}
+h1{font-size:clamp(42px,7vw,78px);line-height:1.02;max-width:800px;margin:18px 0}.hero p{font-size:19px;color:#e0e7eb;max-width:650px}
+.btn{display:inline-block;background:var(--gold);color:#101820;text-decoration:none;font-weight:800;padding:14px 22px;border-radius:3px;margin:14px 10px 0 0}
+.btn.outline{background:transparent;border:1px solid white;color:white}
+.wrap{max-width:1160px;margin:auto;padding:75px 22px}.section-tag{color:#a36b08;font-weight:800;letter-spacing:2px;font-size:12px}h2{font-size:clamp(30px,4vw,46px);line-height:1.1;margin:10px 0 18px}.intro{font-size:18px;max-width:760px;color:#53616b}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.tile{background:white;padding:26px;border-top:4px solid var(--gold);box-shadow:0 10px 30px #0b1b2b0d}.tile h3{margin:8px 0}.number{font-size:13px;color:#9b6a13;font-weight:900;letter-spacing:2px}
+.dark{background:var(--navy);color:white}.dark .intro{color:#c4d0d8}.dark .tile{background:#102b40;color:white;box-shadow:none}.steps{counter-reset:step}.step{padding:18px 0;border-bottom:1px solid #385064;display:flex;gap:18px}.step b{color:var(--gold);font-size:22px}
+.formbox{background:white;padding:28px;max-width:720px;box-shadow:0 10px 35px #0b1b2b12;margin-top:25px}
+label{display:block;font-weight:bold;font-size:14px;margin:13px 0 5px}input,select,textarea{width:100%;padding:13px;border:1px solid #cbd2d7;border-radius:3px;font:inherit}textarea{min-height:100px}
+button.submit{margin-top:18px;background:var(--navy);color:white;padding:14px 22px;border:0;font-weight:bold;cursor:pointer}
+.note{font-size:13px;color:#63717a}.contact{background:#f0e8d8}.contact a{color:#77500b;font-weight:bold}
+footer{background:#04121d;color:#b9c5cc;padding:30px 22px;text-align:center;font-size:13px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}nav{display:none}.hero{min-height:520px}.wrap{padding:55px 20px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand">LEARN A SKILL<span>SKILLS • OPPORTUNITY • GROWTH</span></div>
+  <nav><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#join">How to Join</a><a href="#contact">Contact</a></nav>
+  <button class="lang" onclick="toggleLanguage()">Kiswahili</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+  <div class="eyebrow" data-en="A KENYA-WIDE SKILLS INITIATIVE" data-sw="MPANGO WA UJUZI KOTE KENYA">A KENYA-WIDE SKILLS INITIATIVE</div>
+  <h1 data-en="LEARN A SKILL. BUILD YOUR FUTURE." data-sw="JIFUNZE UJUZI. JENGA MUSTAKABALI WAKO.">LEARN A SKILL. BUILD YOUR FUTURE.</h1>
+  <p data-en="Discover practical skills, unlock your potential and take the next step towards new opportunities. A programme created to inspire learning and growth across Kenya."
+     data-sw="Gundua ujuzi wa vitendo, tambua uwezo wako na uchukue hatua kuelekea fursa mpya. Mpango unaolenga kuhamasisha kujifunza na maendeleo kote Kenya.">Discover practical skills, unlock your potential and take the next step towards new opportunities. A programme created to inspire learning and growth across Kenya.</p>
+  <a class="btn" href="#join" data-en="REGISTER YOUR INTEREST" data-sw="JISAJILI KWA NIA">REGISTER YOUR INTEREST</a>
+  <a class="btn outline" href="#about" data-en="DISCOVER THE PROGRAMME" data-sw="FAHAMU KUHUSU MPANGO">DISCOVER THE PROGRAMME</a>
+</div></section>
+<section class="wrap" id="about">
+  <div class="section-tag" data-en="WHO WE ARE" data-sw="SISI NI NANI">WHO WE ARE</div>
+  <h2 data-en="Skills create possibilities." data-sw="Ujuzi hufungua fursa.">Skills create possibilities.</h2>
+  <p class="intro" data-en="LEARN A SKILL PROGRAM is a Kenya-wide initiative designed to encourage people to learn useful, practical skills and explore pathways to personal and professional growth. We believe that everyone deserves the chance to learn, improve and move forward."
+  data-sw="LEARN A SKILL PROGRAM ni mpango unaolenga kuhamasisha watu kote Kenya kujifunza ujuzi muhimu wa vitendo na kuchunguza njia za kujikuza binafsi na kitaaluma. Tunaamini kila mtu anastahili nafasi ya kujifunza, kuimarika na kusonga mbele.">LEARN A SKILL PROGRAM is a Kenya-wide initiative designed to encourage people to learn useful, practical skills and explore pathways to personal and professional growth. We believe that everyone deserves the chance to learn, improve and move forward.</p>
+</section>
+<section class="dark" id="skills"><div class="wrap">
+  <div class="section-tag" data-en="EXPLORE & GROW" data-sw="JIFUNZE NA UKUE">EXPLORE & GROW</div>
+  <h2 data-en="Your next skill starts here." data-sw="Ujuzi wako unaofuata unaanzia hapa.">Your next skill starts here.</h2>
+  <p class="intro" data-en="Explore learning areas that can be featured as the programme develops. Specific courses, trainers, locations and schedules will be announced when confirmed."
+  data-sw="Gundua maeneo ya kujifunza yatakayowekwa kadri mpango unavyoendelea. Kozi, wakufunzi, maeneo na ratiba zitatangazwa zitakapothibitishwa.">Explore learning areas that can be featured as the programme develops. Specific courses, trainers, locations and schedules will be announced when confirmed.</p>
+  <div class="grid">
+    <article class="tile"><div class="number">01 / DIGITAL</div><h3 data-en="Digital Skills" data-sw="Ujuzi wa Kidijitali">Digital Skills</h3><p data-en="Build confidence using digital tools and online resources." data-sw="Jenga ujasiri wa kutumia zana za kidijitali na rasilimali za mtandaoni.">Build confidence using digital tools and online resources.</p></article>
+    <article class="tile"><div class="number">02 / PRACTICAL</div><h3 data-en="Hands-on Skills" data-sw="Ujuzi wa Vitendo">Hands-on Skills</h3><p data-en="Explore practical learning and skills you can apply in everyday life." data-sw="Jifunze ujuzi wa vitendo unaoweza kutumia katika maisha ya kila siku.">Explore practical learning and skills you can apply in everyday life.</p></article>
+    <article class="tile"><div class="number">03 / ENTERPRISE</div><h3 data-en="Business & Enterprise" data-sw="Biashara na Ujasiriamali">Business & Enterprise</h3><p data-en="Learn about ideas, initiative and the foundations of enterprise." data-sw="Jifunze kuhusu mawazo, ubunifu na misingi ya ujasiriamali.">Learn about ideas, initiative and the foundations of enterprise.</p></article>
+  </div>
+</div></section>
+<section class="wrap" id="join">
+  <div class="section-tag" data-en="TAKE THE FIRST STEP" data-sw="CHUKUA HATUA YA KWANZA">TAKE THE FIRST STEP</div>
+  <h2 data-en="How to get involved" data-sw="Jinsi ya kushiriki">How to get involved</h2>
+  <div class="steps">
+    <div class="step"><b>01</b><div><strong data-en="Register your interest" data-sw="Jaza taarifa zako">Register your interest</strong><div data-en="Send your details using the form below." data-sw="Tuma taarifa zako kupitia fomu iliyo hapa chini.">Send your details using the form below.</div></div></div>
+    <div class="step"><b>02</b><div><strong data-en="Hear from the programme team" data-sw="Pokea mawasiliano kutoka kwa timu">Hear from the programme team</strong><div data-en="We will share confirmed information about available learning opportunities." data-sw="Tutakujulisha kuhusu fursa za mafunzo zitakapothibitishwa.">We will share confirmed information about available learning opportunities.</div></div></div>
+    <div class="step"><b>03</b><div><strong data-en="Start learning" data-sw="Anza kujifunza">Start learning</strong><div data-en="Follow the official instructions for the selected course or activity." data-sw="Fuata maelekezo rasmi ya kozi au shughuli utakayochagua.">Follow the official instructions for the selected course or activity.</div></div></div>
+  </div>
+  <div class="formbox">
+    <h3 data-en="Register your interest" data-sw="Jisajili kuonyesha nia">Register your interest</h3>
+    <p class="note" data-en="This is a preview form. It will not send or store your details until connected to a registration service."
+       data-sw="Hii ni fomu ya majaribio. Haitatuma wala kuhifadhi taarifa zako hadi iunganishwe na huduma ya usajili.">This is a preview form. It will not send or store your details until connected to a registration service.</p>
+    <form onsubmit="event.preventDefault();alert('Thank you! This preview form is not connected yet. Please use the programme contact details once published.');">
+      <label for="name" data-en="Full name" data-sw="Majina kamili">Full name</label><input id="name" required placeholder="Your name">
+      <label for="phone" data-en="Phone number" data-sw="Nambari ya simu">Phone number</label><input id="phone" type="tel" required placeholder="07XX XXX XXX">
+      <label for="county" data-en="County" data-sw="Kaunti">County</label><input id="county" placeholder="e.g. Nakuru">
+      <label for="interest" data-en="What would you like to learn?" data-sw="Ungependa kujifunza nini?">What would you like to learn?</label><textarea id="interest" placeholder="Tell us about your interests"></textarea>
+      <button class="submit" type="submit" data-en="SUBMIT INTEREST (PREVIEW)" data-sw="TUMA TAARIFA (MAJARIBIO)">SUBMIT INTEREST (PREVIEW)</button>
+    </form>
+  </div>
+</section>
+<section class="contact" id="contact"><div class="wrap">
+  <div class="section-tag" data-en="GET IN TOUCH" data-sw="WASILIANA NASI">GET IN TOUCH</div>
+  <h2 data-en="Let's grow skills across Kenya." data-sw="Tukuze ujuzi kote Kenya.">Let's grow skills across Kenya.</h2>
+  <p class="intro" data-en="Official phone number, email address and social media links will be added here before public launch."
+     data-sw="Nambari rasmi ya simu, barua pepe na viungo vya mitandao ya kijamii vitaongezwa hapa kabla ya uzinduzi wa umma.">Official phone number, email address and social media links will be added here before public launch.</p>
+  <p><strong>LEARN A SKILL PROGRAM</strong><br>Kenya</p>
+  <p><strong>WhatsApp:</strong> <a href="https://wa.me/254793526829" target="_blank" rel="noopener">0793 526 829 — Chat with us</a></p>
+</div></section>
+</main>
+<footer>© <span id="year"></span> LEARN A SKILL PROGRAM. <span data-en="All rights reserved." data-sw="Haki zote zimehifadhiwa.">All rights reserved.</span></footer>
+<script>
+let lang='en';
+function toggleLanguage(){lang=lang==='en'?'sw':'en';document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset[lang]);document.querySelector('.lang').textContent=lang==='en'?'Kiswahili':'English';document.documentElement.lang=lang;}
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
